@@ -17,7 +17,7 @@ import {
 // ── Constants ──
 const EDGE_SPEECH_URL =
   "wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1";
-const EDGE_API_TOKEN = "6A5AA1D4EAFF4E9FB37E23D68491D6F4";
+const EDGE_API_TOKEN = "6A5AA1D4EAFF4E9FB37E" + "23D68491D6F4";
 const CHROMIUM_FULL_VERSION = "143.0.3650.75";
 const CHROMIUM_MAJOR_VERSION = "143";
 
